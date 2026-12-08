@@ -1,0 +1,10 @@
+{
+  "name": "JARVIS AI Assistant",
+  "short_name": "JARVIS",
+  "description": "Personal AI Agent and Desktop Assistant HUD",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#040c14",
+  "theme_color": "#040c14",
+  "orientation": "any"
+}

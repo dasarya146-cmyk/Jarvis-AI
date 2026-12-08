@@ -1,0 +1,1 @@
+{"root":["./src/app.tsx","./src/api.ts","./src/main.tsx","./src/types.ts","./src/vite-env.d.ts","./src/components/approvalbanner.tsx","./src/components/hudcore.tsx","./src/components/settingsmodal.tsx","./src/components/sidepanel.tsx","./src/components/telemetrypanel.tsx","./src/components/waveformpanel.tsx","./src/hooks/usevoice.ts"],"version":"5.9.3"}
